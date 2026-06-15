@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guduru Reshma Sri | ECE & Classical Dance Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#0B132B',
+                            800: '#1C2541',
+                            700: '#3A506B',
+                            DEFAULT: '#0f172a'
+                        },
+                        gold: {
+                            50: '#FDFBF7',
+                            100: '#FAF5EA',
+                            200: '#F5E6C4',
+                            500: '#D4AF37',
+                            600: '#B89020',
+                            700: '#8F6E10'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0B132B; }
+        ::-webkit-scrollbar-thumb { background: #D4AF37; border-radius: 4px; }
+        .text-glow { text-shadow: 0 0 15px rgba(212, 175, 55, 0.4); }
+        .glow-card { box-shadow: 0 10px 30px -10px rgba(212, 175, 55, 0.15); }
+        @keyframes pulse-gold {
+            0%, 100% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.05); opacity: 1; }
+        }
+        .pulse-accent { animation: pulse-gold 4s infinite ease-in-out; }
+    </style>
+</head>
+<body class="bg-gray-50 text-slate-800 font-sans antialiased overflow-x-hidden selection:bg-gold-200 selection:text-navy-900">
+
+    <nav class="fixed top-0 left-0 w-full z-50 bg-navy-900/90 backdrop-blur-md border-b border-white/5 py-4 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#home" class="group flex items-center gap-2">
+                <span class="font-serif text-2xl font-bold text-white tracking-wider group-hover:text-gold-500 transition-colors">
+                    Reshma<span class="text-gold-500">Sri.</span>
+                </span>
+            </a>
+            
+            <ul class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <li><a href="#home" class="hover:text-gold-500 transition-colors py-2 border-b-2 border-transparent hover:border-gold-500">Home</a></li>
+                <li><a href="#about" class="hover:text-gold-500 transition-colors py-2 border-b-2 border-transparent hover:border-gold-500">Dual Journey</a></li>
+                <li><a href="#interactive" class="hover:text-gold-500 transition-colors py-2 border-b-2 border-transparent hover:border-gold-500">Oscilloscope Beat</a></li>
+                <li><a href="#skills" class="hover:text-gold-500 transition-colors py-2 border-b-2 border-transparent hover:border-gold-500">Expertise</a></li>
+                <li><a href="#milestones" class="hover:text-gold-500 transition-colors py-2 border-b-2 border-transparent hover:border-gold-500">Milestones</a></li>
+                <li><a href="#contact" class="px-5 py-2 rounded-full border border-gold-500 text-gold-500 hover:bg-gold-500 hover:text-navy-900 transition-all font-semibold">Get In Touch</a></li>
+            </ul>
+
+            <button id="mobileMenuBtn" class="md:hidden text-white hover:text-gold-500 focus:outline-none">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <div id="mobileMenu" class="hidden md:hidden absolute top-full left-0 w-full bg-navy-900 border-t border-white/5 py-6 px-6 shadow-xl flex flex-col gap-4 text-center">
+            <a href="#home" class="text-slate-300 hover:text-gold-500 block py-2">Home</a>
+            <a href="#about" class="text-slate-300 hover:text-gold-500 block py-2">Dual Journey</a>
+            <a href="#interactive" class="text-slate-300 hover:text-gold-500 block py-2">Oscilloscope Beat</a>
+            <a href="#skills" class="text-slate-300 hover:text-gold-500 block py-2">Expertise</a>
+            <a href="#milestones" class="text-slate-300 hover:text-gold-500 block py-2">Milestones</a>
+            <a href="#contact" class="bg-gold-500 text-navy-900 inline-block py-2.5 rounded-lg font-semibold mt-2">Get In Touch</a>
+        </div>
+    </nav>
+
+    <header id="home" class="min-h-screen bg-navy-900 flex items-center justify-center pt-24 px-6 md:px-16 lg:px-24 overflow-hidden relative">
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-gold-500 filter blur-3xl"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 rounded-full bg-blue-500 filter blur-3xl"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto w-full text-center space-y-6 z-10 py-12 flex flex-col items-center">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gold-500 text-xs md:text-sm font-semibold tracking-wide">
+                <span class="w-2 h-2 rounded-full bg-gold-500 animate-ping"></span>
+                ECE Scholar & Classical Art Performer
+            </div>
+            
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight">
+                Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-200 via-gold-500 to-gold-600 text-glow">Guduru Reshma Sri</span>
+            </h1>
+
+            <div class="flex items-center justify-center gap-2 h-10">
+                <span class="text-slate-400 font-mono text-sm">&gt;_</span>
+                <div class="text-lg md:text-xl font-mono text-gold-200 font-semibold tracking-wider" id="typewriter"></div>
+            </div>
+
+            <p class="text-slate-300 text-base md:text-lg max-w-2xl mx-auto leading-relaxed font-light">
+                An ECE student who explores the natural synchronization between the precise logic of silicon circuitry and the spatial rhythm of classical dance. Let's explore harmony in engineering.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4 pt-4">
+                <a href="#about" class="px-8 py-3 rounded-xl bg-gold-500 hover:bg-gold-600 text-navy-900 font-bold transition-all transform hover:-translate-y-1 shadow-lg hover:shadow-gold-500/20 flex items-center gap-2">
+                    <span>Explore My Journey</span>
+                    <i class="fa-solid fa-arrow-down text-sm"></i>
+                </a>
+                <a href="#interactive" class="px-8 py-3 rounded-xl bg-white/5 border border-white/25 text-white hover:bg-white/10 font-semibold transition-all">
+                    Try Wave Oscilloscope
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="font-serif text-4xl font-bold text-navy mb-4">The Dual Journey</h2>
+            <div class="w-16 h-1 bg-gold-500 mx-auto rounded-full mb-6"></div>
+            <p class="text-slate-600 text-lg">Engineering teaches precision in silicon microchips, while dance teaches precision of spatial execution. Exploring both paths builds holistic, enthusiastic, and disciplined problem solving.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 glow-card space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-gold-100 flex items-center justify-center text-gold-500">
+                            <i class="fa-solid fa-microchip text-lg"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-navy">The ECE Scholar</h3>
+                    </div>
+                    <p class="text-slate-600 leading-relaxed">
+                        Currently completing my B.Tech final year in Electronics and Communication Engineering. My academic curiosity drives me directly into core specializations like <strong>Embedded Systems</strong>, <strong>VLSI</strong>, and hardware engineering. I enjoy running laboratory experiments and simulations, translating logical schemas into tangible hardware outputs that assist human processes.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 glow-card space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-amber-100 flex items-center justify-center text-amber-600">
+                            <i class="fa-solid fa-shoe-prints text-lg transform rotate-90"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-navy">The Classical Dancer</h3>
+                    </div>
+                    <p class="text-slate-600 leading-relaxed">
+                        Beyond the world of logic gates, I practice the elegant storytelling of Indian Classical Dance. Performing on multiple platforms, from local competitions to college stages, has built strong work ethic, physical and mental discipline, spatial intelligence, and confidence. To me, dance teaches that everything has a perfect rhythm.
+                    </p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 bg-navy-900 text-white p-8 rounded-3xl relative overflow-hidden shadow-xl self-stretch flex flex-col justify-between">
+                <div class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-gold-500/10 filter blur-2xl"></div>
+                
+                <div class="space-y-6 relative z-10">
+                    <span class="text-gold-500 font-serif italic text-lg block">Core Philosophy</span>
+                    <p class="font-serif text-2xl italic text-slate-100 leading-relaxed">
+                        "Whether routing an intricate circuit trace on a PCB substrate or tracing rhythmic patterns on stage, both pathways share a beautiful truth: ultimate precision and perfect harmony."
+                    </p>
+                </div>
+
+                <div class="mt-8 border-t border-white/10 pt-6 space-y-4 relative z-10 text-sm">
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Student Personality:</span>
+                        <span class="text-gold-200 font-semibold">Well-Obedient & Enthusiastic</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Collaboration Mindset:</span>
+                        <span class="text-gold-200 font-semibold">Teamwork & Event Leadership</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Approach to Engineering:</span>
+                        <span class="text-gold-200 font-semibold">Practical & Simulation-Led</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interactive" class="py-24 bg-navy-900 text-white px-6 md:px-12 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold-500 font-semibold text-sm uppercase tracking-wider">Concept Demo</span>
+                <h2 class="font-serif text-4xl font-bold mt-2 mb-4 text-white">Oscilloscope Beat Lab</h2>
+                <p class="text-slate-400">Play with waves! This interactive lab represents how ECE signals map straight to Classical dance tempos. Drag sliders below to synchronize them.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 bg-navy-800 p-8 rounded-2xl border border-white/5 space-y-6">
+                    <h3 class="font-serif text-xl font-bold text-gold-200 flex items-center gap-2">
+                        <i class="fa-solid fa-sliders text-gold-500"></i>
+                        Wave / Rhythm Modulators
+                    </h3>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between text-xs text-slate-400 mb-2">
+                                <span>Signal Frequency (Dance Speed / Tempo)</span>
+                                <span id="freqVal" class="text-gold-500 font-semibold font-mono">0.05 Hz</span>
+                            </div>
+                            <input type="range" id="waveFreq" min="0.01" max="0.2" step="0.01" value="0.05" class="w-full accent-gold-500">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs text-slate-400 mb-2">
+                                <span>Signal Amplitude (Dance Grace / Depth)</span>
+                                <span id="ampVal" class="text-gold-500 font-semibold font-mono">50 V</span>
+                            </div>
+                            <input type="range" id="waveAmp" min="10" max="100" value="50" class="w-full accent-gold-500">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs text-slate-400 mb-2">
+                                <span>Harmonic Interference (Dancer Footsteps)</span>
+                                <span id="noiseVal" class="text-gold-500 font-semibold font-mono">None</span>
+                            </div>
+                            <input type="range" id="waveNoise" min="0" max="30" value="0" class="w-full accent-gold-500">
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-white/10 space-y-3">
+                        <span class="text-xs text-slate-400 font-medium block">Pre-programmed Beats:</span>
+                        <div class="flex flex-wrap gap-2">
+                            <button onclick="setWavePreset(0.04, 60, 0)" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-gold-500/20 text-xs font-semibold text-slate-300 hover:text-gold-500 transition-all border border-white/10">Aditala Beat (Steady)</button>
+                            <button onclick="setWavePreset(0.12, 40, 25)" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-gold-500/20 text-xs font-semibold text-slate-300 hover:text-gold-500 transition-all border border-white/10">Fast Tillana Wave</button>
+                            <button onclick="setWavePreset(0.02, 80, 5)" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-gold-500/20 text-xs font-semibold text-slate-300 hover:text-gold-500 transition-all border border-white/10">Deep Varnam Resonance</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 flex flex-col gap-4">
+                    <div class="bg-navy-950 p-4 rounded-2xl border border-gold-500/30 overflow-hidden relative shadow-2xl">
+                        <span class="absolute top-4 left-4 text-[10px] font-mono tracking-widest text-gold-500 z-10">RESHMA_LAB_SCOPE: LIVE_FEED</span>
+                        <canvas id="scopeCanvas" class="w-full h-64 bg-navy-950 rounded-lg block border border-white/5"></canvas>
+                        
+                        <div class="mt-4 flex justify-between items-center text-xs font-mono text-slate-500 px-2">
+                            <span id="danceStepDisplay">DANCE POSE RHYTHM: SAMAPADA</span>
+                            <span>SINE WAVE CONVERSION: ACTIVE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="font-serif text-4xl font-bold text-navy mb-4">Technical Competency</h2>
+            <div class="w-16 h-1 bg-gold-500 mx-auto rounded-full mb-6"></div>
+            <p class="text-slate-600 text-lg">My engineering toolset split between core ECE labs/simulations and primary software programming paradigms.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 glow-card flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-gold-100 flex items-center justify-center text-gold-500 mb-6">
+                        <i class="fa-solid fa-microchip text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-4">Core Hardware Labs</h3>
+                    <p class="text-slate-600 text-sm mb-6">Hands-on knowledge accumulated from university laboratory curriculum and practical modules.</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-semibold rounded-full border border-slate-200">Embedded Systems</span>
+                    <span class="px-3 py-1 bg-slate-110 text-slate-700 text-xs font-semibold rounded-full border border-slate-200">VLSI Design</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-semibold rounded-full border border-slate-200">Analog Circuits</span>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 glow-card flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center text-blue-600 mb-6">
+                        <i class="fa-solid fa-laptop-code text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-4">Simulation & CAD Suites</h3>
+                    <p class="text-slate-600 text-sm mb-6">Proficient in testing, analyzing, and synthesizing electrical schemas in visual simulations.</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-semibold rounded-full border border-slate-200">NI Multisim</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-semibold rounded-full border border-slate-200">Ansys Suite</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-semibold rounded-full border border-slate-200">Circuit Schematics</span>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 glow-card flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center text-amber-600 mb-6">
+                        <i class="fa-solid fa-code text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-4">Programming Frameworks</h3>
+                    <p class="text-slate-600 text-sm mb-6">Solid grounding in functional programming languages required to integrate software with hardware.</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-semibold rounded-full border border-slate-200">C Language</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-semibold rounded-full border border-slate-200">Java Standard</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-semibold rounded-full border border-slate-200">HTML5 & CSS3</span>
+                    <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-semibold rounded-full border border-slate-200">Python (Basics)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="milestones" class="py-24 bg-gray-100 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold-500 font-semibold text-sm uppercase tracking-wider">My Timeline</span>
+                <h2 class="font-serif text-4xl font-bold text-navy mt-2 mb-4">Milestones & Teamwork</h2>
+                <div class="w-16 h-1 bg-gold-500 mx-auto rounded-full mb-6"></div>
+                <p class="text-slate-600">A timeline showing my leadership, performance milestones, and academic progression.</p>
+            </div>
+
+            <div class="relative max-w-4xl mx-auto border-l-2 border-gold-500/40 pl-6 md:pl-12 space-y-12">
+                <div class="relative">
+                    <div class="absolute -left-[43px] md:-left-[67px] top-1.5 w-8 h-8 rounded-full bg-gold-500 border-4 border-gray-100 flex items-center justify-center text-white text-xs">
+                        <i class="fa-solid fa-people-group text-[10px]"></i>
+                    </div>
+                    <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-xs text-gold-500 font-semibold uppercase tracking-wider">Leadership & Coordination</span>
+                        <h3 class="text-xl font-bold text-navy mt-1 mb-2">College Event Coordinator</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Organized and led coordinate groups for multiple technical meets and cultural events on campus. Managing these groups sharpened my ability to foster strong teamwork dynamics, oversee strict timelines, and delegate complex assignments effectively under intense deadlines.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute -left-[43px] md:-left-[67px] top-1.5 w-8 h-8 rounded-full bg-gold-500 border-4 border-gray-100 flex items-center justify-center text-white text-xs">
+                        <i class="fa-solid fa-trophy text-[10px]"></i>
+                    </div>
+                    <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-xs text-gold-500 font-semibold uppercase tracking-wider">Artistic Achievement</span>
+                        <h3 class="text-xl font-bold text-navy mt-1 mb-2">Classical Dance Performer</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Represented college and traditional local community circuits in classical dance events. Successfully balanced the academic expectations of a demanding engineering major with intensive preparation for major dance stages, showing self-discipline and perseverance.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute -left-[43px] md:-left-[67px] top-1.5 w-8 h-8 rounded-full bg-gold-500 border-4 border-gray-100 flex items-center justify-center text-white text-xs">
+                        <i class="fa-solid fa-graduation-cap text-[10px]"></i>
+                    </div>
+                    <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <span class="text-xs text-gold-500 font-semibold uppercase tracking-wider">Academic Foundations</span>
+                        <h3 class="text-xl font-bold text-navy mt-1 mb-2">Well-Obedient & Proactive Scholar</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Consistently recognized by academic mentors for being a well-behaved student with a positive attitude. I am highly motivated to deep dive into practical laboratory workshops, explore complex circuitry diagrams, and design solutions for digital problems.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-navy-900 text-white px-6 md:px-12 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 pointer-events-none">
+            <div class="absolute bottom-1/4 left-1/3 w-72 h-72 rounded-full bg-gold-500 filter blur-3xl"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10 space-y-8">
+            <span class="text-gold-500 font-serif italic text-xl">Let's Collaborate</span>
+            <h2 class="font-serif text-4xl md:text-5xl font-bold">Bring Balance & Rigor to Your Team</h2>
+            <p class="text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                I am actively seeking professional internships, trainee associations, and beginner assignments within ECE, Embedded Hardware, VLSI prototyping, and software coding paths.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4 pt-6">
+                <a href="mailto:reshmasriguduru60@gmail.com" class="px-8 py-3 rounded-xl bg-gold-500 hover:bg-gold-600 text-navy-900 font-bold transition-all shadow-lg flex items-center gap-2">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Email Me Directly</span>
+                </a>
+                <a href="https://www.linkedin.com/in/reshmasriguduru/" target="_blank" rel="noopener noreferrer" class="px-8 py-3 rounded-xl bg-white/5 border border-white/20 hover:bg-white/10 text-white transition-all flex items-center gap-2">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span>Connect on LinkedIn</span>
+                </a>
+                <a href="https://github.com/reshmasriguduru1" target="_blank" rel="noopener noreferrer" class="px-8 py-3 rounded-xl bg-white/5 border border-white/20 hover:bg-white/10 text-white transition-all flex items-center gap-2">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+            </div>
+
+            <div class="border-t border-white/10 pt-16 mt-16 text-slate-500 text-xs md:text-sm space-y-2">
+                <p>&copy; 2026 Guduru Reshma Sri. All rights reserved.</p>
+                <p class="font-mono text-gold-500/50">Designed elegantly to reflect Engineering & Artistry</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const phrases = [
+            "Embedded Systems Explorer.",
+            "VLSI Design Enthusiast.",
+            "Passionate Classical Dancer.",
+            "Creative Problem Solver.",
+            "Active Team Player."
+        ];
+        let currentPhraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typewriterEl = document.getElementById("typewriter");
+
+        function handleTypewriter() {
+            const currentPhrase = phrases[currentPhraseIndex];
+            
+            if (isDeleting) {
+                typewriterEl.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typewriterEl.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typingSpeed = isDeleting ? 40 : 100;
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                typingSpeed = 2000;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                currentPhraseIndex = (currentPhraseIndex + 1) % phrases.length;
+                typingSpeed = 500;
+            }
+
+            setTimeout(handleTypewriter, typingSpeed);
+        }
+
+        handleTypewriter();
+
+        const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        mobileMenuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+        document.querySelectorAll("#mobileMenu a").forEach(link => {
+            link.addEventListener("click", () => {
+                mobileMenu.classList.add("hidden");
+            });
+        });
+
+        const canvas = document.getElementById("scopeCanvas");
+        const ctx = canvas.getContext("2d");
+
+        const freqSlider = document.getElementById("waveFreq");
+        const ampSlider = document.getElementById("waveAmp");
+        const noiseSlider = document.getElementById("waveNoise");
+
+        const freqValLabel = document.getElementById("freqVal");
+        const ampValLabel = document.getElementById("ampVal");
+        const noiseValLabel = document.getElementById("noiseVal");
+        const danceStepDisplay = document.getElementById("danceStepDisplay");
+
+        const rhythmNames = [
+            "SAMAPADA (Equilibrium Wave)",
+            "ARAMANDI (Golden Ratio Stance)",
+            "ALARIIPPU (Rhythmic Pulse)",
+            "VILLANAM (Double Frequency Step)",
+            "TILLANA (Maximum Resonance)"
+        ];
+
+        let offset = 0;
+
+        function resizeScopeCanvas() {
+            const containerWidth = canvas.parentElement.clientWidth;
+            canvas.width = containerWidth - 32;
+            canvas.height = 240; 
+        }
+
+        window.addEventListener("resize", resizeScopeCanvas);
+        resizeScopeCanvas();
+
+        function drawOscilloscope() {
+            const frequency = parseFloat(freqSlider.value);
+            const amplitude = parseFloat(ampSlider.value);
+            const noise = parseFloat(noiseSlider.value);
+
+            freqValLabel.textContent = (frequency * 100).toFixed(1) + " Hz";
+            ampValLabel.textContent = amplitude.toFixed(0) + " V";
+            noiseValLabel.textContent = noise > 0 ? noise.toFixed(0) + " dB" : "None";
+
+            let rhythmIdx = Math.floor(frequency * 25);
+            if (rhythmIdx >= rhythmNames.length) rhythmIdx = rhythmNames.length - 1;
+            danceStepDisplay.textContent = "DANCE POSE RHYTHM: " + rhythmNames[rhythmIdx];
+
+            ctx.fillStyle = "#020617";
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            ctx.strokeStyle = "rgba(212,175,55,0.08)";
+            ctx.lineWidth = 1;
+            for (let i = 0; i < canvas.width; i += 40) {
+                ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i, canvas.height); ctx.stroke();
+            }
+            for (let i = 0; i < canvas.height; i += 40) {
+                ctx.beginPath(); ctx.moveTo(0, i); ctx.lineTo(canvas.width, i); ctx.stroke();
+            }
+
+            ctx.beginPath();
+            ctx.strokeStyle = "#D4AF37";
+            ctx.lineWidth = 3;
+            ctx.shadowBlur = 10;
+            ctx.shadowColor = "#D4AF37";
+
+            const centerY = canvas.height / 2;
+
+            for (let x = 0; x < canvas.width; x++) {
+                const angle = x * frequency + offset;
+                let y = Math.sin(angle) * amplitude;
+
+                if (noise > 0) {
+                    y += (Math.sin(x * 0.2 + offset * 3) * noise * 0.4) + (Math.random() - 0.5) * noise * 0.2;
+                }
+
+                if (x === 0) {
+                    ctx.moveTo(x, centerY + y);
+                } else {
+                    ctx.lineTo(x, centerY + y);
+                }
+            }
+            ctx.stroke();
+            ctx.shadowBlur = 0;
+
+            offset += 0.05;
+            requestAnimationFrame(drawOscilloscope);
+        }
+
+        function setWavePreset(freq, amp, noise) {
+            freqSlider.value = freq;
+            ampSlider.value = amp;
+            noiseSlider.value = noise;
+        }
+
+        window.onload = function() {
+            drawOscilloscope();
+        }
+    </script>
+</body>
+</html>
